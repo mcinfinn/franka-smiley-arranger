@@ -1,4 +1,4 @@
-#note to self this is where all the magic happens dont get lost in all the files :)
+#note to self this is where all the magic happens dont get lost in all the files :) + test commit
 import threading
 import time
 
